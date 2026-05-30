@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Datasets (regenerated on first run)
+data/
+
+# Model checkpoints
+*.pth
+*.pt
+*.ckpt
+
+# Secrets / local env
+.env
+.env.*
+!.env.example
+
+# Notebooks / editors
+.ipynb_checkpoints/
+.vscode/
+.idea/
+
+# NOTE: runs/*/train.csv are intentionally tracked — they are the evidence
+# behind the numbers in RESULTS.md / README.md.

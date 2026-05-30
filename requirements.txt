@@ -1,0 +1,6 @@
+torch>=2.0
+norse>=1.1
+numpy>=1.24
+matplotlib>=3.7
+einops>=0.7
+tqdm>=4.65
